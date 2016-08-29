@@ -64,14 +64,14 @@ Operadores: Deve conter espaço antes e depois de operadores.
 
         Exceção: O uso dos operadores ++, --, +=, *=... não terá espaço entre eles.
 
-Quebra de linhas: Não haverá duas quebras de linhas seguidas.
+Quebra de Linhas: Não haverá duas quebras de linhas seguidas.
 
 	Funções: Deve conter quebra de linha antes e depois de sua declaração.
 	Exemplo:
 
 	Classes: Antes e após sua declaração inicial.
 
-	Variável:
+	Variável: A variáveis serão declaradas uma em cada linha, formando um bloco de declaração, e após esse haverá uma quebra de linha.
 
 Métodos
 	public: Utilizar comentários no formato do javadoc.
