@@ -1,13 +1,13 @@
 # Guia de Estilo
 
-Linguagem do programa: Java
+**Linguagem do programa:** Java
 
-IDE: IntelliJ - JetBrains
+**IDE:** IntelliJ - JetBrains
 
-Cabeçalho: Toda classe deve conter um cabeçalho com as seguintes informações:
+**Cabeçalho:** Toda classe deve conter um cabeçalho com as seguintes informações:
 
 
-Comentários: Os comentários com mais de uma linha devem ser utilizados no padrão /** ... */
+**Comentários:** Os comentários com mais de uma linha devem ser utilizados no padrão /** ... */
 
 	Exemplo:
 		/**
