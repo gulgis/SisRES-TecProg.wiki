@@ -1,14 +1,86 @@
 # Guia de Estilo
 
-## 1. Identificação dos elementos de programação
+Linguagem do programa: Java
 
-## 2. Topologia("Layout")
+IDE: IntelliJ - JetBrains
 
-## 3. Documentação
+Cabeçalho: Toda classe deve conter um cabeçalho com as seguintes informações:
 
-## 4. Uso da Linguagem - Regras
 
-## 5. Uso da Linguagem - Coleções
+Comentários: Os comentários com mais de uma linha devem ser utilizados no padrão /** ... */
+
+	Exemplo:
+		/**
+		File: VehicleOwner.java
+		Purpose: Maintain Vehicle owner's data
+		*/
+
+Os comentários com apenas uma linha, ou que sejam curtos, podem utilizar o formato a seguir:
+	Exemplo:
+		// Empty constructor required.
+
+		OBS: Espaço logo após declarção do "//" e ponto final ao final das sentenças.
+
+Declaração de variáveis e métodos:
+	Deve-se adicionar uma quebra de linha após a declaração de alguma váriavel ou de um bloco de variáveis.
+
+	Cada linha deve ter apenas uma váriavel declarada.
+
+		Exemplo:
+		opcao = Integer.parseInt(sc.nextLine());
+
+		switch(opcao){
+
+
+
+Idioma de variáveis, métodos, comentários e classes: Inglês
+
+Padrão de nomes e váriveis: CamelCase
+
+Nomes de Método: deve conter verbo.
+
+Nomes de Classes: Substantivos
+	Exemplo:
+	RegisterData
+	VehicleOwner
+
+O uso das chaves deve seguir o seguinte padrão:
+	Exemplo:
+		public void setName(String name){
+				this.name = name;
+
+		}
+
+Operadores: Deve conter espaço antes e depois de operadores.
+
+	Exemplo 1:
+		int hasCar = 0;
+
+	Exemplo 2:
+		for(int i = 0; i < ownersList.size(); i++) Exceção: O uso dos operadores ++, --, +=, *=... não terá espaço entre eles.
+
+Quebra de linhas: Não haverá duas quebras de linhas seguidas.
+
+	Funções: Deve conter quebra de linha antes e depois de sua declaração.
+	Exemplo:
+
+	Classes: Antes e após sua declaração inicial.
+
+	Variável:
+
+Métodos
+	public: Utilizar comentários no formato do javadoc.
+		/**
+		 Sets the name of the user
+		 @param name
+		 */
+
+	private: Utilizar comentários de modo a não ser gerado pelo javadoc, seguindo o exemplo.
+		/*
+
+		*/
+
+Variáveis
 
 ## 6. Referências
 
