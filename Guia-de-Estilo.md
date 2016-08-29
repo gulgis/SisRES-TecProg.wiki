@@ -31,6 +31,8 @@ Declaração de variáveis e métodos:
 
 		switch(opcao){
 
+                }
+
 
 
 Idioma de variáveis, métodos, comentários e classes: Inglês
@@ -46,6 +48,7 @@ Nomes de Classes: Substantivos
 
 O uso das chaves deve seguir o seguinte padrão:
 	Exemplo:
+
 		public void setName(String name){
 				this.name = name;
 
@@ -57,7 +60,9 @@ Operadores: Deve conter espaço antes e depois de operadores.
 		int hasCar = 0;
 
 	Exemplo 2:
-		for(int i = 0; i < ownersList.size(); i++) Exceção: O uso dos operadores ++, --, +=, *=... não terá espaço entre eles.
+		for(int i = 0; i < ownersList.size(); i++) 
+
+        Exceção: O uso dos operadores ++, --, +=, *=... não terá espaço entre eles.
 
 Quebra de linhas: Não haverá duas quebras de linhas seguidas.
 
