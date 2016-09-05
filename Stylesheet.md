@@ -344,10 +344,10 @@ This section addresses implementation comments. Javadoc is addressed separately 
 
 Block comments are indented at the same level as the surrounding code. They may be in /* ... */ style or // ... style. For multi-line /* ... */ comments, subsequent lines must start with * aligned with the * on the previous line.
 
-/*
- * This is                   /* Or you can
- * okay.                      * even do this. */
- */
+    /*
+     * This is                   /* Or you can
+     * okay.                      * even do this. */
+     */
 
 Comments are not enclosed in boxes drawn with asterisks or other characters.
 
