@@ -8,9 +8,9 @@ Like other programming style guides, the issues covered span not only aesthetic 
 
 In this document, unless otherwise clarified:
 
-*The term class is used inclusively to mean an "ordinary" class, enum class, interface or annotation type (@interface).
-*The term comment always refers to implementation comments. We do not use the phrase "documentation comments", instead using the common term "Javadoc."
-*Other "terminology notes" will appear occasionally throughout the document.
+* The term class is used inclusively to mean an "ordinary" class, enum class, interface or annotation type (@interface).
+* The term comment always refers to implementation comments. We do not use the phrase "documentation comments", instead using the common term "Javadoc."
+* Other "terminology notes" will appear occasionally throughout the document.
 
 # 2. Source file basics
 
